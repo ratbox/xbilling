@@ -1,4 +1,4 @@
-CREATE TABLE tracker_event
+CREATE TABLE event
 (
 	timestamp DateTime('UTC') DEFAULT now(),
 	account_id LowCardinality(UUID),
