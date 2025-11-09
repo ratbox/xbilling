@@ -1,0 +1,18 @@
+#!/bin/bash -e
+# This file is part of Adspect anti-fraud software.
+# Copyright (C) 2019-2025 Adspect.  All rights reserved.
+#
+# THIS IS UNPUBLISHED PROPRIETARY SOURCE CODE OF ADSPECT.
+# The copyright notice above does not evidence any
+# actual or intended publication of such source code.
+
+source "$(dirname "$0")/../.env"
+
+clickhouse-client \
+	--database="$CLICKHOUSE_DATABASE" \
+	--host="$CLICKHOUSE_HOSTNAME" \
+	--user="$CLICKHOUSE_USERNAME" \
+	--password="$CLICKHOUSE_PASSWORD" \
+	"$@"
+
+# vim: ts=4 sw=4 noet

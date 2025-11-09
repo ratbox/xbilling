@@ -1,0 +1,21 @@
+/*
+ *  This file is part of XBilling payments software.
+ *  Copyright (C) 2019-2025 XBilling.  All rights reserved.
+ */
+
+.metrics {
+	font-weight: 300 !important;
+}
+.metrics .text-xs {
+	font-size: 10px !important;
+	line-height: 12px;
+}
+.metrics .text-lg {
+	font-size: 18px !important;
+	line-height: 22px;
+	color: #53585d;
+}
+
+/*
+ * vim: ts=4 sw=4 noet
+ */

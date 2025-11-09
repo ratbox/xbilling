@@ -1,0 +1,27 @@
+/*
+ *  This file is part of XBilling payments software.
+ *  Copyright (C) 2019-2025 XBilling.  All rights reserved.
+ *
+ *  THIS IS UNPUBLISHED PROPRIETARY SOURCE CODE OF ADSPECT.
+ *  The copyright notice above does not evidence any
+ *  actual or intended publication of such source code.
+ */
+
+.typewriter {
+	border-right: 7px solid transparent;
+	animation: cursor infinite 0.75s step-start;
+}
+.typewriter::after {
+	content: "";
+	animation: typewriter infinite 11s step-end;
+	padding: 0 1.5rem 0 1rem;
+}
+@keyframes cursor {
+	0%   { border-right-color: transparent; }
+	50%  { border-right-color: inherit; }
+	100% { border-right-color: transparent; }
+}
+
+/*
+ * vim: ts=4 sw=4 noet
+ */

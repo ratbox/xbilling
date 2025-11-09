@@ -1,0 +1,66 @@
+/*
+ *  This file is part of XBilling payments software.
+ *  Copyright (C) 2019-2025 XBilling.  All rights reserved.
+ *
+ *  THIS IS UNPUBLISHED PROPRIETARY SOURCE CODE OF ADSPECT.
+ *  The copyright notice above does not evidence any
+ *  actual or intended publication of such source code.
+ */
+
+@keyframes typewriter {
+	0%   { content: ""; background-color: transparent; }
+	1%   { content: "G"; }
+	2%   { content: "Go"; }
+	3%   { content: "Goo"; }
+	4%   { content: "Goog"; }
+	5%   { content: "Googl"; }
+	6%   { content: "Google"; }
+	14%  { content: "Google"; background-color: rgba(41, 90, 218, 0.3); }
+	16%  { content: ""; background-color: transparent; }
+	17%  { content: "F"; }
+	18%  { content: "Fa"; }
+	19%  { content: "Fac"; }
+	20%  { content: "Face"; }
+	21%  { content: "Faceb"; }
+	22%  { content: "Facebo"; }
+	23%  { content: "Faceboo"; }
+	24%  { content: "Facebook"; }
+	32%  { content: "Facebook"; background-color: rgba(41, 90, 218, 0.3); }
+	34%  { content: ""; background-color: transparent; }
+	35%  { content: "T"; }
+	36%  { content: "Ti"; }
+	37%  { content: "Tik"; }
+	38%  { content: "TikT"; }
+	39%  { content: "TikTo"; }
+	40%  { content: "TikTok"; }
+	48%  { content: "TikTok"; background-color: rgba(41, 90, 218, 0.3); }
+	50%  { content: ""; background-color: transparent; }
+	51%  { content: "B"; }
+	52%  { content: "Bi"; }
+	53%  { content: "Bin"; }
+	54%  { content: "Bing"; }
+	62%  { content: "Bing"; background-color: rgba(41, 90, 218, 0.3); }
+	64%  { content: ""; background-color: transparent; }
+	65%  { content: "Y"; }
+	66%  { content: "Ya"; }
+	67%  { content: "Yan"; }
+	68%  { content: "Yand"; }
+	69%  { content: "Yande"; }
+	70%  { content: "Yandex"; }
+	78%  { content: "Yandex"; background-color: rgba(41, 90, 218, 0.3); }
+	80%  { content: ""; background-color: transparent; text-decoration: underline; }
+	81%  { content: "a"; }
+	82%  { content: "an"; }
+	83%  { content: "any"; }
+	84%  { content: "anyt"; }
+	85%  { content: "anyth"; }
+	86%  { content: "anythi"; }
+	87%  { content: "anythin"; }
+	88%  { content: "anything"; }
+	98%  { content: "anything"; background-color: rgba(41, 90, 218, 0.3); }
+	100% { content: ""; background-color: transparent; text-decoration: none; }
+}
+
+/*
+ * vim: ts=4 sw=4 noet
+ */
